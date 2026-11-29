@@ -1,5 +1,5 @@
-# Core CPU environment for decision reproduction, calibration audit, and evaluation
-numpy==2.3.0
-pandas==3.0.5
-scikit-learn==1.9.0
-scipy==1.18.0
+# Core CPU dependencies (compatible with Python 3.10+)
+numpy>=1.26.0
+pandas>=2.0.0
+scikit-learn>=1.4.0
+scipy>=1.11.0

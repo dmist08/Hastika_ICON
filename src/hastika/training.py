@@ -227,8 +227,8 @@ def train_kfold_muril(
         AutoModelForSequenceClassification,
         AutoTokenizer,
         get_cosine_schedule_with_warmup,
-        logging as hf_logging,
     )
+    from transformers import logging as hf_logging
 
     hf_logging.set_verbosity_error()
     data_path = Path(data_dir).expanduser().resolve()
@@ -496,7 +496,7 @@ def infer_checkpoints_muril(
     config = AutoConfig.from_pretrained(MODEL_NAME, **load_kwargs)
     config.num_labels = num_labels
 
-    views = list(zip(*(dual_script(text) for text in frame["Comment"])))
+    views = list(zip(*(dual_script(text) for text in frame["Comment"]), strict=True))
     result = np.zeros((len(frame), num_labels), dtype=np.float32)
 
     for ckpt in checked_paths:
@@ -506,7 +506,7 @@ def infer_checkpoints_muril(
         del state
         model.to(resolved_device).eval()
 
-        for texts, weight in zip(views, (0.6, 0.4)):
+        for texts, weight in zip(views, (0.6, 0.4), strict=True):
             for start in range(0, len(texts), batch_size):
                 batch_texts = list(texts[start : start + batch_size])
                 enc = tokenizer(

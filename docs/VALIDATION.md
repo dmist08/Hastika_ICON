@@ -63,3 +63,6 @@ Reproduced via `scripts/calibrate_task_b.py` on the frozen 5-fold pooled OOF pro
 | :--- | :---: | :--- | :--- |
 | `submissions/Bhulku_taskA.csv` | 806 | `Non-Hate`: 411, `Hate`: 395 | `d72e9e5f021a30e362e5902420afa5c6e98e82f164f76be7de683042ee917098` |
 | `submissions/Bhulku_taskB.csv` | 396 | `Gender`: 172, `Political`: 67, `Others`: 60, `Religion`: 45, `Geo-political`: 29, `Violence`: 23 | `517e8bede52c003e94bdb0bd0ac231a945b360f05c76cc265242adbce986d132` |
+
+*Exact locally audited CPU environment versions (Python 3.13.5, Windows 11): `numpy==2.3.0`, `pandas==3.0.5`, `scikit-learn==1.9.0`, `scipy==1.18.0`.*
+

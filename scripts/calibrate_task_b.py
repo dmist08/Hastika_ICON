@@ -90,8 +90,10 @@ def main() -> None:
 
     skf = StratifiedKFold(n_splits=5, shuffle=True, random_state=2026)
     for fold_idx, (fit_idx, eval_idx) in enumerate(skf.split(oof_probs, y)):
+        fit_y = y[fit_idx]
+        fit_p = oof_probs[fit_idx]
         result = differential_evolution(
-            lambda w: -macro_f1_fast(y[fit_idx], (oof_probs[fit_idx] * w).argmax(axis=1)),
+            lambda w, target=fit_y, probs=fit_p: -macro_f1_fast(target, (probs * w).argmax(axis=1)),
             bounds,
             seed=42,
             maxiter=50,

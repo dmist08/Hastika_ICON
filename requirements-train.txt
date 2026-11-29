@@ -3,5 +3,5 @@
 torch>=2.1.0
 transformers>=4.40.0
 accelerate>=0.30.0
-indic-transliteration==2.3.82
+indic-transliteration>=2.3.0
 matplotlib>=3.8.0
