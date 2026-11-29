@@ -1,0 +1,59 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hastika-icon2026"
+version = "1.0.0"
+description = "Reproducible pipeline and evaluation audit for HASTIKA @ ICON-2026 Kannada-English hate speech and target identification"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [
+  { name = "Dharmikkumar Mistry" },
+  { name = "Swayam Patel" },
+  { name = "Dhairya Patel" },
+  { name = "Nirav Kachhiya" },
+  { name = "Shyam Viththalani" },
+]
+dependencies = [
+  "numpy>=1.26.0",
+  "pandas>=2.0.0",
+  "scikit-learn>=1.4.0",
+  "scipy>=1.11.0",
+]
+
+[project.optional-dependencies]
+train = [
+  "torch>=2.1.0",
+  "transformers>=4.40.0",
+  "accelerate>=0.30.0",
+  "indic-transliteration>=2.3.0",
+]
+figures = [
+  "matplotlib>=3.8.0",
+]
+dev = [
+  "pytest>=8.0.0",
+  "ruff>=0.6.0",
+]
+
+[project.urls]
+Repository = "https://github.com/dmist08/Hastika_ICON"
+
+[project.scripts]
+hastika = "hastika.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+target-version = "py310"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]

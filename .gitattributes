@@ -1,0 +1,2 @@
+* text=auto eol=lf
+submissions/*.csv -text

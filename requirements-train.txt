@@ -1,0 +1,7 @@
+-r requirements.txt
+# GPU training and checkpoint inference dependencies (install a PyTorch wheel matching your CUDA/CPU platform)
+torch>=2.1.0
+transformers>=4.40.0
+accelerate>=0.30.0
+indic-transliteration==2.3.82
+matplotlib>=3.8.0

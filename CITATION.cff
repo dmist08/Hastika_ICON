@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this software or experimental artifacts, please cite the repository and accompanying HASTIKA @ ICON-2026 paper."
+title: "HASTIKA @ ICON-2026: Kannada-English Code-Mixed Hate Speech and Target Identification"
+type: software
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/dmist08/Hastika_ICON"
+authors:
+  - family-names: Mistry
+    given-names: Dharmikkumar
+    affiliation: "Dhirubhai Ambani University, Gandhinagar, India"
+  - family-names: Patel
+    given-names: Swayam
+    affiliation: "Dhirubhai Ambani University, Gandhinagar, India"
+  - family-names: Patel
+    given-names: Dhairya
+    affiliation: "Dhirubhai Ambani University, Gandhinagar, India"
+  - family-names: Kachhiya
+    given-names: Nirav
+    affiliation: "Dhirubhai Ambani University, Gandhinagar, India"
+  - family-names: Viththalani
+    given-names: Shyam
+    affiliation: "Sardar Patel College of Engineering and Technology, Bakrol, Vallabh Vidyanagar, India"
+keywords:
+  - hate-speech-detection
+  - code-mixed-text
+  - kannada-english
+  - muril
+  - icon-2026
+  - nlp
+abstract: "Reproducible pipeline, evaluation tooling, training scripts, and post-submission calibration audit for HASTIKA @ ICON-2026 binary hate speech detection (Task A) and six-class target identification (Task B)."

@@ -1,0 +1,52 @@
+# Credentials & Environment Secrets
+.env
+.env.*
+kaggle.json
+**/kaggle.json
+*.pem
+*.key
+*token*
+*credential*
+
+# Private Organizer Datasets & Local Outputs (Do not redistribute dataset CSVs)
+data/
+private_data/
+runs/
+outputs/
+models/
+checkpoints/
+figures/generated/
+*.npy
+*.npz
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.h5
+*.zip
+*.log
+
+# Exclude arbitrary CSV/TSV files except verified official prediction deliverables
+*.csv
+*.tsv
+!submissions/Bhulku_taskA.csv
+!submissions/Bhulku_taskB.csv
+
+# Python & Packaging Artifacts
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+
+# OS & Editor Files
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,22 @@
+{
+  "task": "A",
+  "backbone": "google/muril-base-cased",
+  "model_revision": null,
+  "class_order": ["Non-Hate", "Hate"],
+  "folds": 5,
+  "seed": 42,
+  "max_length": 256,
+  "batch_size": 32,
+  "max_epochs": 8,
+  "patience": 3,
+  "lr_backbone": 0.000015,
+  "lr_head": 0.00005,
+  "weight_decay_backbone": 0.01,
+  "weight_decay_head": 0.0,
+  "warmup_ratio": 0.1,
+  "label_smoothing": 0.02,
+  "class_weight": null,
+  "test_forward_weight": 0.6,
+  "test_reverse_weight": 0.4,
+  "official_submission_note": "Submitted final Task A CSV (1.000000 Macro-F1) was deterministically generated via cross-task ID membership across Task B partitions (expected_hate=395). Separately evaluated 5-fold MuRIL argmax achieved 0.795172 Macro-F1."
+}
